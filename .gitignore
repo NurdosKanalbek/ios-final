@@ -1,0 +1,15 @@
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+
+# Swift Package Manager
+# (Package.resolved is NOT ignored, we commit it)
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
