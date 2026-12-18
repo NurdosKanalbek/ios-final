@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Nav-fV-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Favorites Navigation Controller-->
+        <scene sceneID="Nsc-fV-001">
+            <objects>
+                <navigationController id="Nav-fV-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Favorites" image="heart" catalog="system" id="Tbi-fV-001"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Nbr-fV-001">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="Fvc-fV-001" kind="relationship" relationship="rootViewController" id="Sgr-fV-001"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Frs-fV-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-400" y="100"/>
+        </scene>
+        <!--Favorites-->
+        <scene sceneID="Fsc-fV-001">
+            <objects>
+                <viewController id="Fvc-fV-001" customClass="FavoritesViewController" customModule="ArtExplorer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Fvw-fV-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="Ftv-fV-001">
+                                <rect key="frame" x="0.0" y="103" width="393" height="715"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="FavoriteCell" id="Fcl-fV-001" customClass="FavoriteCell" customModule="ArtExplorer" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="76"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Fcl-fV-001" id="Fcv-fV-001">
+                                            <rect key="frame" x="0.0" y="0.0" width="362.66666666666669" height="76"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Fcs-fV-001">
+                                                    <rect key="frame" x="16" y="10" width="338.66666666666669" height="56"/>
+                                                    <subviews>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Fci-fV-001">
+                                                            <rect key="frame" x="0.0" y="0.0" width="56" height="56"/>
+                                                            <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                                                            <color key="tintColor" systemColor="tertiaryLabelColor"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="56" id="Cst-fV-001"/>
+                                                                <constraint firstAttribute="height" constant="56" id="Cst-fV-002"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="Fls-fV-001">
+                                                            <rect key="frame" x="68" y="6.8333333333333339" width="270.66666666666669" height="42.333333333333329"/>
+                                                            <subviews>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Artwork title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Flt-fV-001">
+                                                                    <rect key="frame" x="0.0" y="0.0" width="270.66666666666669" height="20.333333333333332"/>
+                                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                                                                    <color key="textColor" systemColor="labelColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rating" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Flr-fV-001">
+                                                                    <rect key="frame" x="0.0" y="24.333333333333332" width="270.66666666666669" height="18"/>
+                                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleSubhead"/>
+                                                                    <color key="textColor" systemColor="systemOrangeColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                        </stackView>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="Fcs-fV-001" firstAttribute="top" secondItem="Fcv-fV-001" secondAttribute="top" constant="10" id="Cst-fV-003"/>
+                                                <constraint firstItem="Fcs-fV-001" firstAttribute="leading" secondItem="Fcv-fV-001" secondAttribute="leading" constant="16" id="Cst-fV-004"/>
+                                                <constraint firstItem="Fcv-fV-001" firstAttribute="trailing" secondItem="Fcs-fV-001" secondAttribute="trailing" constant="8" id="Cst-fV-005"/>
+                                                <constraint firstItem="Fcv-fV-001" firstAttribute="bottom" secondItem="Fcs-fV-001" secondAttribute="bottom" priority="999" constant="10" id="Cst-fV-006"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="artworkImageView" destination="Fci-fV-001" id="Out-fV-001"/>
+                                            <outlet property="ratingLabel" destination="Flr-fV-001" id="Out-fV-002"/>
+                                            <outlet property="titleLabel" destination="Flt-fV-001" id="Out-fV-003"/>
+                                            <segue destination="Drf-fV-001" kind="show" identifier="showDetail" id="Sgd-fV-001"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="Fvc-fV-001" id="Out-fV-004"/>
+                                    <outlet property="delegate" destination="Fvc-fV-001" id="Out-fV-005"/>
+                                </connections>
+                            </tableView>
+                            <stackView hidden="YES" opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Fes-fV-001">
+                                <rect key="frame" x="32" y="364" width="329" height="124"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Fei-fV-001">
+                                        <rect key="frame" x="0.0" y="0.0" width="329" height="56"/>
+                                        <color key="tintColor" systemColor="secondaryLabelColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="56" id="Cst-fV-007"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="No favorites yet" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Fet-fV-001">
+                                        <rect key="frame" x="0.0" y="68" width="329" height="23.666666666666671"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                        <color key="textColor" systemColor="labelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tap Favorite on any artwork." textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Fem-fV-001">
+                                        <rect key="frame" x="0.0" y="103.66666666666667" width="329" height="20.333333333333329"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Fsa-fV-001"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Ftv-fV-001" firstAttribute="top" secondItem="Fsa-fV-001" secondAttribute="top" id="Cst-fV-008"/>
+                            <constraint firstItem="Ftv-fV-001" firstAttribute="leading" secondItem="Fsa-fV-001" secondAttribute="leading" id="Cst-fV-009"/>
+                            <constraint firstItem="Fsa-fV-001" firstAttribute="trailing" secondItem="Ftv-fV-001" secondAttribute="trailing" id="Cst-fV-010"/>
+                            <constraint firstItem="Fsa-fV-001" firstAttribute="bottom" secondItem="Ftv-fV-001" secondAttribute="bottom" id="Cst-fV-011"/>
+                            <constraint firstItem="Fes-fV-001" firstAttribute="centerY" secondItem="Fvw-fV-001" secondAttribute="centerY" id="Cst-fV-012"/>
+                            <constraint firstItem="Fes-fV-001" firstAttribute="leading" secondItem="Fsa-fV-001" secondAttribute="leading" constant="32" id="Cst-fV-013"/>
+                            <constraint firstItem="Fsa-fV-001" firstAttribute="trailing" secondItem="Fes-fV-001" secondAttribute="trailing" constant="32" id="Cst-fV-014"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Favorites" id="Fni-fV-001"/>
+                    <connections>
+                        <outlet property="emptyImageView" destination="Fei-fV-001" id="Out-fV-008"/>
+                        <outlet property="emptyStackView" destination="Fes-fV-001" id="Out-fV-006"/>
+                        <outlet property="tableView" destination="Ftv-fV-001" id="Out-fV-007"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Frs-fV-002" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="400" y="100"/>
+        </scene>
+        <!--Detail storyboard reference-->
+        <scene sceneID="Dsc-fV-001">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Detail" referencedIdentifier="ArtworkDetailViewController" id="Drf-fV-001" sceneMemberID="viewController"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Frs-fV-003" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1000" y="100"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="heart" catalog="system" width="128" height="107"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372549019611" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="tertiaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.29803921568627451" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
