@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Tbc-mA-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Tab Bar Controller-->
+        <scene sceneID="Tsc-mA-001">
+            <objects>
+                <tabBarController id="Tbc-mA-001" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Tbr-mA-001">
+                        <rect key="frame" x="0.0" y="0.0" width="1000" height="1000"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="Nav-mA-001" kind="relationship" relationship="viewControllers" id="Sgt-mA-001"/>
+                        <segue destination="Frf-mA-001" kind="relationship" relationship="viewControllers" id="Sgt-mA-002"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Frs-mA-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-900" y="100"/>
+        </scene>
+        <!--Artworks Navigation Controller-->
+        <scene sceneID="Nsc-mA-001">
+            <objects>
+                <navigationController id="Nav-mA-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Artworks" image="paintpalette" catalog="system" id="Tbi-mA-001"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Nbr-mA-001">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="Avc-mA-001" kind="relationship" relationship="rootViewController" id="Sgr-mA-001"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Frs-mA-002" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-100" y="-200"/>
+        </scene>
+        <!--Artworks-->
+        <scene sceneID="Asc-mA-001">
+            <objects>
+                <viewController id="Avc-mA-001" customClass="ArtworksViewController" customModule="ArtExplorer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Avw-mA-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="Atv-mA-001">
+                                <rect key="frame" x="0.0" y="103" width="393" height="666"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="ArtworkCell" id="Acl-mA-001" customClass="ArtworkCell" customModule="ArtExplorer" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="90"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Acl-mA-001" id="Acv-mA-001">
+                                            <rect key="frame" x="0.0" y="0.0" width="362.66666666666669" height="90"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Acs-mA-001">
+                                                    <rect key="frame" x="16" y="10" width="338.66666666666669" height="70"/>
+                                                    <subviews>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Aci-mA-001">
+                                                            <rect key="frame" x="0.0" y="0.0" width="70" height="70"/>
+                                                            <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                                                            <color key="tintColor" systemColor="tertiaryLabelColor"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="70" id="Cst-mA-001"/>
+                                                                <constraint firstAttribute="height" constant="70" id="Cst-mA-002"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="Als-mA-001">
+                                                            <rect key="frame" x="82" y="3.6666666666666643" width="256.66666666666669" height="62.666666666666671"/>
+                                                            <subviews>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Artwork title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Alt-mA-001">
+                                                                    <rect key="frame" x="0.0" y="0.0" width="256.66666666666669" height="20.333333333333332"/>
+                                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                                                                    <color key="textColor" systemColor="labelColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Artist" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ala-mA-001">
+                                                                    <rect key="frame" x="0.0" y="24.333333333333332" width="256.66666666666669" height="18"/>
+                                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleSubhead"/>
+                                                                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Date" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ald-mA-001">
+                                                                    <rect key="frame" x="0.0" y="46.333333333333336" width="256.66666666666669" height="16"/>
+                                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleFootnote"/>
+                                                                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                        </stackView>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="Acs-mA-001" firstAttribute="top" secondItem="Acv-mA-001" secondAttribute="top" constant="10" id="Cst-mA-003"/>
+                                                <constraint firstItem="Acs-mA-001" firstAttribute="leading" secondItem="Acv-mA-001" secondAttribute="leading" constant="16" id="Cst-mA-004"/>
+                                                <constraint firstItem="Acv-mA-001" firstAttribute="trailing" secondItem="Acs-mA-001" secondAttribute="trailing" constant="8" id="Cst-mA-005"/>
+                                                <constraint firstItem="Acv-mA-001" firstAttribute="bottom" secondItem="Acs-mA-001" secondAttribute="bottom" priority="999" constant="10" id="Cst-mA-006"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="artistLabel" destination="Ala-mA-001" id="Out-mA-001"/>
+                                            <outlet property="artworkImageView" destination="Aci-mA-001" id="Out-mA-002"/>
+                                            <outlet property="dateLabel" destination="Ald-mA-001" id="Out-mA-003"/>
+                                            <outlet property="titleLabel" destination="Alt-mA-001" id="Out-mA-004"/>
+                                            <segue destination="Drf-mA-001" kind="show" identifier="showDetail" id="Sgd-mA-001"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="Avc-mA-001" id="Out-mA-005"/>
+                                    <outlet property="delegate" destination="Avc-mA-001" id="Out-mA-006"/>
+                                </connections>
+                            </tableView>
+                            <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="Aai-mA-001">
+                                <rect key="frame" x="178" y="407.66666666666669" width="37" height="37"/>
+                            </activityIndicatorView>
+                            <stackView hidden="YES" opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Ams-mA-001">
+                                <rect key="frame" x="32" y="358.66666666666669" width="329" height="134.66666666666666"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Ami-mA-001">
+                                        <rect key="frame" x="0.0" y="0.0" width="329" height="56"/>
+                                        <color key="tintColor" systemColor="secondaryLabelColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="56" id="Cst-mA-007"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Something went wrong" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Aml-mA-001">
+                                        <rect key="frame" x="0.0" y="68" width="329" height="20.333333333333332"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Arb-mA-001">
+                                        <rect key="frame" x="0.0" y="100.33333333333334" width="329" height="34.333333333333336"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Try again"/>
+                                        <connections>
+                                            <action selector="retryTapped:" destination="Avc-mA-001" eventType="touchUpInside" id="Act-mA-001"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Asa-mA-001"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Atv-mA-001" firstAttribute="top" secondItem="Asa-mA-001" secondAttribute="top" id="Cst-mA-008"/>
+                            <constraint firstItem="Atv-mA-001" firstAttribute="leading" secondItem="Asa-mA-001" secondAttribute="leading" id="Cst-mA-009"/>
+                            <constraint firstItem="Asa-mA-001" firstAttribute="trailing" secondItem="Atv-mA-001" secondAttribute="trailing" id="Cst-mA-010"/>
+                            <constraint firstItem="Asa-mA-001" firstAttribute="bottom" secondItem="Atv-mA-001" secondAttribute="bottom" id="Cst-mA-011"/>
+                            <constraint firstItem="Aai-mA-001" firstAttribute="centerX" secondItem="Avw-mA-001" secondAttribute="centerX" id="Cst-mA-012"/>
+                            <constraint firstItem="Aai-mA-001" firstAttribute="centerY" secondItem="Avw-mA-001" secondAttribute="centerY" id="Cst-mA-013"/>
+                            <constraint firstItem="Ams-mA-001" firstAttribute="centerY" secondItem="Avw-mA-001" secondAttribute="centerY" id="Cst-mA-014"/>
+                            <constraint firstItem="Ams-mA-001" firstAttribute="leading" secondItem="Asa-mA-001" secondAttribute="leading" constant="32" id="Cst-mA-015"/>
+                            <constraint firstItem="Asa-mA-001" firstAttribute="trailing" secondItem="Ams-mA-001" secondAttribute="trailing" constant="32" id="Cst-mA-016"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Artworks" id="Ani-mA-001">
+                        <barButtonItem key="rightBarButtonItem" image="line.3.horizontal.decrease.circle" catalog="system" id="Abb-mA-001">
+                            <connections>
+                                <segue destination="Fvc-mA-001" kind="presentation" identifier="showFilter" id="Sgf-mA-001"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="loadingIndicator" destination="Aai-mA-001" id="Out-mA-007"/>
+                        <outlet property="messageImageView" destination="Ami-mA-001" id="Out-mA-008"/>
+                        <outlet property="messageLabel" destination="Aml-mA-001" id="Out-mA-009"/>
+                        <outlet property="messageStackView" destination="Ams-mA-001" id="Out-mA-010"/>
+                        <outlet property="retryButton" destination="Arb-mA-001" id="Out-mA-011"/>
+                        <outlet property="tableView" destination="Atv-mA-001" id="Out-mA-012"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Frs-mA-003" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="-200"/>
+        </scene>
+        <!--Filter-->
+        <scene sceneID="Fsc-mA-001">
+            <objects>
+                <viewController id="Fvc-mA-001" customClass="FilterViewController" customModule="ArtExplorer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Fvw-mA-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="Fst-mA-001">
+                                <rect key="frame" x="20" y="83" width="353" height="255.66666666666666"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Filter &amp; Sort" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Flt-mA-001">
+                                        <rect key="frame" x="0.0" y="0.0" width="353" height="26.333333333333332"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                        <color key="textColor" systemColor="labelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Search, for example: cats" textAlignment="natural" minimumFontSize="17" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="Ftf-mA-001">
+                                        <rect key="frame" x="0.0" y="42.333333333333329" width="353" height="34"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <textInputTraits key="textInputTraits" autocorrectionType="no" returnKeyType="search"/>
+                                    </textField>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sort by" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Fls-mA-001">
+                                        <rect key="frame" x="0.0" y="92.333333333333329" width="353" height="18"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleSubhead"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="Fsg-mA-001">
+                                        <rect key="frame" x="0.0" y="126.33333333333333" width="353" height="32"/>
+                                        <segments>
+                                            <segment title="Default"/>
+                                            <segment title="A-Z"/>
+                                            <segment title="Newest"/>
+                                            <segment title="Oldest"/>
+                                        </segments>
+                                    </segmentedControl>
+                                    <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Fsr-mA-001">
+                                        <rect key="frame" x="0.0" y="174.33333333333334" width="353" height="31"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Only public domain" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Flp-mA-001">
+                                                <rect key="frame" x="0.0" y="5.3333333333333144" width="294" height="20.333333333333332"/>
+                                                <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                <color key="textColor" systemColor="labelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="Fsw-mA-001">
+                                                <rect key="frame" x="302" y="0.0" width="51" height="31"/>
+                                            </switch>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Fsb-mA-001">
+                                        <rect key="frame" x="0.0" y="221.33333333333334" width="353" height="34.333333333333336"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Fbr-mA-001">
+                                                <rect key="frame" x="0.0" y="0.0" width="170.66666666666666" height="34.333333333333336"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="gray" title="Reset"/>
+                                                <connections>
+                                                    <action selector="resetTapped:" destination="Fvc-mA-001" eventType="touchUpInside" id="Act-mA-002"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Fba-mA-001">
+                                                <rect key="frame" x="182.66666666666666" y="0.0" width="170.33333333333334" height="34.333333333333336"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Apply"/>
+                                                <connections>
+                                                    <action selector="applyTapped:" destination="Fvc-mA-001" eventType="touchUpInside" id="Act-mA-003"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Fsa-mA-001"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Fst-mA-001" firstAttribute="top" secondItem="Fsa-mA-001" secondAttribute="top" constant="24" id="Cst-mA-017"/>
+                            <constraint firstItem="Fst-mA-001" firstAttribute="leading" secondItem="Fsa-mA-001" secondAttribute="leading" constant="20" id="Cst-mA-018"/>
+                            <constraint firstItem="Fsa-mA-001" firstAttribute="trailing" secondItem="Fst-mA-001" secondAttribute="trailing" constant="20" id="Cst-mA-019"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="publicDomainSwitch" destination="Fsw-mA-001" id="Out-mA-013"/>
+                        <outlet property="searchTextField" destination="Ftf-mA-001" id="Out-mA-014"/>
+                        <outlet property="sortSegmentedControl" destination="Fsg-mA-001" id="Out-mA-015"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Frs-mA-004" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1500" y="-200"/>
+        </scene>
+        <!--Detail storyboard reference-->
+        <scene sceneID="Dsc-mA-001">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Detail" referencedIdentifier="ArtworkDetailViewController" id="Drf-mA-001" sceneMemberID="viewController"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Frs-mA-005" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1300" y="300"/>
+        </scene>
+        <!--Favorites storyboard reference-->
+        <scene sceneID="Fsc-mA-002">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Favorites" id="Frf-mA-001" sceneMemberID="viewController"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Frs-mA-006" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-100" y="500"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="line.3.horizontal.decrease.circle" catalog="system" width="128" height="123"/>
+        <image name="paintpalette" catalog="system" width="128" height="106"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="tertiaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.29803921568627451" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
